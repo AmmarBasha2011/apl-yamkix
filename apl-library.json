@@ -1,0 +1,20 @@
+{
+  "name": "yamkix",
+  "package": "yamkix",
+  "version": "1.0.0",
+  "title": "مكتبة yamkix للغة APL",
+  "description": "مكتبة yamkix للغة APL. كلمات عربية للغة APL تلف حزمة yamkix.",
+  "entry": "yamkix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yamkix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yamkix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yamkix"
+}
